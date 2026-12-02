@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main()
+{
+    printf("<<<<<<<Medam Sahana>>>>>  how are you ");
+    return 0;
+}
